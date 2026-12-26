@@ -26,7 +26,9 @@ The reported experiments used a pilot subset of SPIQA:
 These are pilot subsets, not the complete SPIQA dataset.
 
 ### Installation
-1. Clone this repository using the GitHub repository URL.
+1. Clone this repository:
+Repository: https://github.com/f24607005/PaperLens
+
 2. Install dependencies:
 
 ```bash
@@ -45,7 +47,7 @@ streamlit run app/app.py
 ### Model Assets
 The checkpoints and tokenizer are distributed separately through GitHub Releases because the checkpoint files exceed GitHub's regular repository file-size limit.
 
-Download link: [Add GitHub Release Link]
+Download link: https://github.com/f24607005/PaperLens/releases/tag/v1.0.0
 
 ### Important Limitations
 PaperLens is an experimental research prototype. Generated answers may be incomplete, inaccurate, or repeat information from the figure caption.
