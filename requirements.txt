@@ -1,0 +1,10 @@
+streamlit
+torch
+torchvision
+transformers
+sentencepiece
+accelerate
+Pillow
+numpy
+pandas
+scikit-learn
